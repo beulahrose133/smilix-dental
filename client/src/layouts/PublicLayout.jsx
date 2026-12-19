@@ -32,7 +32,7 @@ export const PublicLayout = () => {
 
       <Navbar />
 
-      <main className="flex-1 pt-16 sm:pt-18">
+      <main className="flex-1 pt-20">
         <Outlet />
       </main>
 
